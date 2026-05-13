@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smile Art Clinic - ابتسامتك فن</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- الهيدر -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-tooth"></i>
+                <h1>Smile <span>Art</span></h1>
+            </div>
+            <nav id="nav-menu">
+                <a href="#home">الرئيسية</a>
+                <a href="#services">خدماتنا</a>
+                <a href="#before-after">قبل وبعد</a>
+                <a href="#pricing">الأسعار</a>
+                <a href="#booking">احجز الآن</a>
+            </nav>
+            <a href="#booking" class="header-btn">موعد سريع</a>
+            <button id="menu-toggle" class="menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Hero مع فيديو -->
+    <section id="home" class="hero">
+        <video autoplay muted loop class="hero-video">
+            <source src="https://videos.pexels.com/video-files/3209828/3209828-hd_1920_1080_25fps.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h2>ابتسامتك <span>لوحة فنية</span> نصنعها بإتقان</h2>
+                <p>أحدث تقنيات تجميل وزراعة الأسنان بدون ألم. مع د. أحمد سمير استشاري تجميل الأسنان</p>
+                <div class="hero-buttons">
+                    <a href="#booking" class="btn-primary"><i class="fas fa-calendar-check"></i> احجز كشف مجاني</a>
+                    <a href="#before-after" class="btn-secondary">شاهد النتائج</a>
+                </div>
+            </div>
+        </div>
+        <div class="wave">
+            <svg viewBox="0 0 1440 120"><path d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path></svg>
+        </div>
+    </section>
+
+    <!-- العرض مع عداد -->
+    <section class="offer-bar">
+        <div class="container">
+            <i class="fas fa-gift"></i>
+            <p>عرض الشهر: خصم 30% على تبييض الأسنان بالليزر</p>
+            <div id="countdown" class="countdown"></div>
+        </div>
+    </section>
+
+    <!-- الخدمات -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">خدماتنا التجميلية والعلاجية</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-teeth-open"></i></div>
+                    <h3>ابتسامة هوليود</h3>
+                    <p>فينير وليمونير بأحدث الخامات الألمانية</p>
+                    <span class="price-tag">تبدأ من 2500 للسن</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-tooth"></i></div>
+                    <h3>زراعة الأسنان</h3>
+                    <p>زراعة فورية بدون ألم وبتقنية الـ 3D</p>
+                    <span class="price-tag">تبدأ من 6000 للسن</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-teeth"></i></div>
+                    <h3>تقويم شفاف</h3>
+                    <p>انفيزالاين الأصلي - تقويم غير مرئي تماماً</p>
+                    <span class="price-tag">باقات تبدأ من 18000</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قبل وبعد Slider -->
+    <section id="before-after" class="before-after">
+        <div class="container">
+            <h2 class="section-title">شوف الفرق بنفسك</h2>
+            <div class="comparison-slider">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600" class="before-img">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600" class="after-img">
+                </div>
+                <input type="range" min="0" max="100" value="50" class="slider" id="comparison-slider">
+                <div class="slider-button"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- حاسبة ابتسامة هوليود -->
+    <section id="pricing" class="calculator-section">
+        <div class="container">
+            <h2 class="section-title">احسب تكلفة ابتسامتك</h2>
+            <div class="calc-box">
+                <label>عدد الأسنان المطلوب تجميلها:</label>
+                <div class="teeth-counter">
+                    <button id="minus-teeth">-</button>
+                    <span id="teeth-count">8</span>
+                    <button id="plus-teeth">+</button>
+                </div>
+                <label>نوع الخامة:</label>
+                <select id="material-type">
+                    <option value="2500">فينير ايماكس - 2500 للسن</option>
+                    <option value="3500">فينير زيركون - 3500 للسن</option>
+                    <option value="4000">ليمونير - 4000 للسن</option>
+                </select>
+                <div class="calc-result">
+                    <p>التكلفة التقديرية:</p>
+                    <strong id="total-price">20,000 جنيه</strong>
+                </div>
+                <small>* السعر تقريبي ويشمل الكشف والأشعة</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- تقييمات العملاء -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">آراء عملائنا</h2>
+            <div class="testimonial-carousel">
+                <div class="testimonial active">
+                    <div class="stars">★★★★★</div>
+                    <p>"كنت خايفة جداً من دكتور الأسنان، بس د. أحمد غير فكرتي تماماً. شغل بدون ألم والنتيجة خيال!"</p>
+                    <h4>منى خالد</h4>
+                </div>
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p>"عملت ابتسامة هوليود والفرق 180 درجة. كل اللي يشوفني يسألني عملتها فين. شكراً Smile Art"</p>
+                    <h4>كريم محمود</h4>
+                </div>
+                <div class="testimonial-nav">
+                    <button id="prev-testimonial"><i class="fas fa-chevron-right"></i></button>
+                    <button id="next-testimonial"><i class="fas fa-chevron-left"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- حجز موعد -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2 class="section-title">احجز موعدك الآن</h2>
+            <form id="bookingForm" class="booking-form">
+                <div class="form-grid">
+                    <input type="text" placeholder="الاسم" required>
+                    <input type="tel" placeholder="رقم الموبايل" required>
+                    <select required>
+                        <option value="">اختر الخدمة</option>
+                        <option>كشف وتشخيص</option>
+                        <option>تبييض أسنان</option>
+                        <option>ابتسامة هوليود</option>
+                        <option>زراعة أسنان</option>
+                        <option>تقويم</option>
+                    </select>
+                    <input type="date" required>
+                </div>
+                <button type="submit" class="btn-primary">تأكيد الحجز على واتساب</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- شات بوت -->
+    <div class="chat-widget">
+        <button id="chat-toggle" class="chat-btn"><i class="fas fa-comment-dots"></i></button>
+        <div id="chat-box" class="chat-box">
+            <div class="chat-header">
+                <h4>مساعد Smile Art</h4>
+                <button id="close-chat"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chat-body" id="chat-body">
+                <div class="bot-msg">أهلاً بيك! أقدر أساعدك ازاي؟ اختار سؤال:</div>
+                <button class="quick-q" data-a="مواعيدنا من 12 ظهراً لـ 9 مساءً طوال الأسبوع ما عدا الجمعة">ما هي مواعيد العيادة؟</button>
+                <button class="quick-q" data-a="الكشف العادي 200 جنيه. ولو هتكمل معانا بنخصمه من تكلفة العلاج">كم سعر الكشف؟</button>
+                <button class="quick-q" data-a="نعم يوجد تقسيط حتى 12 شهر مع ValU وسهولة">هل يوجد تقسيط؟</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2026 Smile Art Clinic. كل ابتسامة وراها قصة</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
